@@ -1,0 +1,30 @@
+# Clés API et variables d'environnement (ne jamais pousser)
+.env
+backend/.env
+frontend/.env
+frontend/.env.local
+*.pem
+*.key
+
+# Poids du modèle local (inutiles avec une API externe)
+backend/model_offload/*.dat
+
+# Caches et environnements Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+
+# Dépendances et builds Node / React
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# Éditeurs / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
